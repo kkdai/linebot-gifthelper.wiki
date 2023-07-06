@@ -1,5 +1,5 @@
 如何登入賣家中心?
-①至賣家中心後台：<https://sellercenter.line.biz/giftshop，點選「登入ID」>
+①至賣家中心後台：<https://sellercenter.line.biz/giftshop> ，點選「登入ID」
 ②點選「使用LINE帳號登入」
 ③輸入帳號、密碼
 
